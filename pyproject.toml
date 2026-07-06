@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
   "numpy>=2.0,<3",
-  "numba>=0.61,<0.66",
+  "numba>=0.61,<0.67",
 ]
 
 [project.optional-dependencies]
